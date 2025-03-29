@@ -21,6 +21,8 @@ We host regular group meetings to discuss ongoing projects and ideas. Schedule a
 ## Work Links
 Access our important resources and collaboration tools below:
 - [Home](https://working-man-needs-money.github.io/WMNM/)
+- [Meeting Info](https://www.notion.so/1c3c40f3f82a80a1a299e9655550b3cb?v=1c3c40f3f82a800e8ecb000c88edbcce)
+- [S0 Kanban Board](https://github.com/orgs/Working-Man-Needs-Money/projects/2/)
 
 ## Contact
 For any questions, reach out via [tbd].
